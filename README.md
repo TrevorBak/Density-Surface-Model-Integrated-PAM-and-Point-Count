@@ -1,4 +1,4 @@
-# Maui_DSM_repo
+# Density-Surface-Model-Integrated-PAM-and-Point-Count
 
 Organization of the project has been structured to follow ProjectTemplate: http://projecttemplate.net/index.html
 
